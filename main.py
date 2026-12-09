@@ -8,8 +8,10 @@ Pure Python standard library; deterministic output.
 import os
 from pathlib import Path
 
+# Writes the cat's one-line review to entry.txt in the output directory.
 LINE = (
     "Two stars. He works all day to afford a flat I already own, "
+    # The cat's verdict: two stars, delivered deadpan.
     "eats standing up, and still acts surprised when I hold his "
     "laptop hostage until dinner."
 )
